@@ -15,7 +15,7 @@ resolution-markers = [
 ]
 
 [options]
-exclude-newer = "2026-04-11T14:35:26.33229Z"
+exclude-newer = "2026-04-11T18:03:05.862828683Z"
 exclude-newer-span = "P3D"
 
 [manifest]
@@ -763,7 +763,7 @@ dev = [
 
 [[package]]
 name = "arize-phoenix-client"
-version = "2.3.1"
+version = "2.3.2"
 source = { editable = "packages/phoenix-client" }
 dependencies = [
     { name = "httpx" },
